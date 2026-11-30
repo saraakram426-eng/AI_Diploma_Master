@@ -1,0 +1,1 @@
+col_drop = ['PassengerId', 'Name', 'Ticket'] 
